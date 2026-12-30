@@ -1,0 +1,16 @@
+{
+  "name": "@h/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "h": "./src/index.ts"
+  },
+  "dependencies": {
+    "@h/core": "workspace:*",
+    "@h/tui": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0"
+  }
+}

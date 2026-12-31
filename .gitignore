@@ -3,3 +3,11 @@ dist/
 *.log
 .DS_Store
 coverage/
+
+# Compiled CLI and local agent state
+/h
+/.pi-loop.json.lock
+.h/
+.env
+.env.*
+!.env.example

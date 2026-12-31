@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="320" viewBox="0 0 1440 320" role="img" aria-labelledby="title description">
+  <title id="title">H Coding Harness</title>
+  <desc id="description">An orange block H beside a path that branches, retries and ends in a passing check.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="0.35">
+      <stop stop-color="#211e24"/>
+      <stop offset=".48" stop-color="#14161d"/>
+      <stop offset="1" stop-color="#191d26"/>
+    </linearGradient>
+    <linearGradient id="face" x2=".28" y2="1">
+      <stop stop-color="#ffac7b"/>
+      <stop offset="1" stop-color="#ff784c"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#9ea5bb" opacity=".22"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="white"/>
+      <stop offset=".26" stop-color="white" stop-opacity="0"/>
+      <stop offset=".62" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <mask id="edges">
+      <rect width="1440" height="320" fill="url(#fade)"/>
+    </mask>
+    <clipPath id="frame">
+      <rect width="1440" height="320" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1440" height="320" fill="url(#background)"/>
+    <rect width="1440" height="320" fill="url(#grid)" mask="url(#edges)"/>
+
+    <!-- Extrude the same H that appears in the terminal welcome screen. -->
+    <g transform="translate(82 82)">
+      <path d="M0 0 27-27H81L54 0ZM126 0 153-27H207L180 0ZM54 64 81 37H126V64Z" fill="#ffcf9f"/>
+      <path d="M54 0 81-27V37L54 64ZM54 116H81V155L54 182ZM180 0 207-27V155L180 182Z" fill="#b14b37"/>
+      <path d="M0 0H54V64H126V0H180V182H126V116H54V182H0Z" fill="url(#face)"/>
+    </g>
+
+    <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+      <text x="353" y="91" fill="#ff9769" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="bold">&gt; h --goal</text>
+      <text x="349" y="182" fill="#fff5ec" font-size="82" font-weight="700" letter-spacing="-3">Coding Harness</text>
+      <text x="354" y="246" fill="#c6c6d1" font-size="32">Plan, edit, test and review in your terminal.</text>
+    </g>
+
+    <!-- A failed attempt branches away from the completed run. -->
+    <g fill="none" stroke-width="4" stroke-linecap="round">
+      <path stroke="#ff9769" d="M1060 160H1236"/>
+      <path stroke="#ff9769" d="M1118 160C1162 160 1140 83 1192 83H1246" opacity=".8"/>
+      <path stroke="#a9bafa" d="M1118 160C1162 160 1140 237 1192 237H1236C1289 237 1268 160 1319 160"/>
+      <path stroke="#8ad9a1" d="M1236 160H1336"/>
+      <g fill="#191c24">
+        <circle cx="1060" cy="160" r="8" stroke="#ff9769"/>
+        <circle cx="1118" cy="160" r="10" stroke="#ff9769"/>
+        <circle cx="1236" cy="160" r="10" stroke="#ff9769"/>
+        <circle cx="1236" cy="237" r="9" stroke="#a9bafa"/>
+      </g>
+      <circle cx="1246" cy="83" r="17" stroke="#ff906a" fill="#38272a"/>
+      <path stroke="#ff906a" d="m1240 77 12 12m0-12-12 12"/>
+      <circle cx="1336" cy="160" r="36" fill="#8ad9a1" opacity=".10"/>
+      <circle cx="1336" cy="160" r="24" fill="#213730" stroke="#8ad9a1"/>
+      <path stroke="#8ad9a1" stroke-linejoin="round" d="m1325 160 8 8 15-17"/>
+    </g>
+  </g>
+</svg>

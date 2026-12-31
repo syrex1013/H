@@ -8,7 +8,8 @@
   },
   "dependencies": {
     "@h/core": "workspace:*",
-    "@h/tui": "workspace:*"
+    "@h/tui": "workspace:*",
+    "@h/web": "workspace:*"
   },
   "devDependencies": {
     "@types/bun": "^1.2.0"

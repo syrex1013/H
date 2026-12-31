@@ -2,12 +2,16 @@
   "name": "h",
   "version": "0.1.0",
   "private": true,
+  "bin": {
+    "h": "./packages/cli/src/index.ts"
+  },
   "workspaces": [
     "packages/*"
   ],
   "scripts": {
-    "typecheck": "tsc -p packages/core && tsc -p packages/cli && tsc -p packages/tui",
-    "test": "bun test"
+    "typecheck": "tsc -p packages/core && tsc -p packages/cli && tsc -p packages/tui && tsc -p packages/web",
+    "test": "bun test",
+    "compile": "bun build packages/cli/src/index.ts --compile --outfile h"
   },
   "devDependencies": {
     "@types/bun": "^1.2.0",
